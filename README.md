@@ -14,7 +14,7 @@ Estudiante de **Licenciatura en Ingeniería en Computación**, enfocado en el de
 * **VITALINK:** Aplicación móvil en Flutter conectada vía BLE con sensores de presión y flexión para capacitación interactiva en primeros auxilios.
 * **IGNIS:** Plataforma web interactiva de monitoreo, mapa de pines ESP32 y simulador de actuadores para detección de incendios ([ver demo](https://idanidots.github.io/IGNIS/)).
 * **SmartLight-ESP32:** Sistema IoT de control de iluminación con ESP32 y relé gestionado desde Flutter (Wi-Fi y Bluetooth) con modos adaptables por edad.
-* **Nodo – Laboratorio IoT:** Catálogo web interactivo de placas, sensores y actuadores con filtros por categoría y fichas técnicas ([ver demo](https://idanidots.github.io/Componentes_TC/)).
+* **Nodo – Laboratorio IoT:** Catálogo web interactivo de placas, sensores y actuadores con filtros por categoría y fichas técnicas ([ver demo](https://idanidots.github.io/Nodo-Laboratorio-IoT/)).
 
 #### 📫 Contacto
 * **Correo:** navarretefdc@gmail.com
