@@ -5,7 +5,7 @@ Estudiante de **Licenciatura en Ingeniería en Computación**, enfocado en el de
 ---
 
 #### 🛠️ Tecnologías y herramientas
-* **Lenguajes:** Java, Dart, C++, JavaScript, SQL
+* **Lenguajes:** Java, Dart, C++, JavaScript, SQL, Python (básico)
 * **Desarrollo Web y Móvil:** Flutter, HTML/CSS, despliegue en Vercel, JPA / JDBC
 * **IoT y Sistemas Embebidos:** ESP32, sensores analógicos, comunicación BLE, procesamiento digital de señales
 * **Infraestructura y Datos:** Docker, InfluxDB, Grafana, Home Assistant, Git & GitHub
