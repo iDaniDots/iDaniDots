@@ -17,4 +17,4 @@ Estudiante de **Licenciatura en Ingeniería en Computación**, enfocado en el de
 * **Nodo – Laboratorio IoT:** Catálogo web interactivo de placas, sensores y actuadores con filtros por categoría y fichas técnicas ([ver demo](https://idanidots.github.io/Nodo-Laboratorio-IoT/)).
 
 #### 📫 Contacto
-* **Correo:** navarretefdc@gmail.com
+* **Correo:** navarretecfd@gmail.com
